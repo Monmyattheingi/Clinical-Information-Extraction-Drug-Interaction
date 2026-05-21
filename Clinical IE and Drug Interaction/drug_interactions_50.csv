@@ -1,0 +1,51 @@
+drug1,drug2,severity,side_effects,recommendation
+Warfarin,Aspirin,Severe,High bleeding risk,Avoid combination
+Warfarin,Ibuprofen,Severe,Gastrointestinal bleeding,Avoid or monitor INR closely
+Warfarin,Clopidogrel,Severe,Severe bleeding,Avoid dual therapy unless necessary
+Insulin,Metformin,Severe,Hypoglycemia,Monitor blood glucose closely
+Lisinopril,Potassium,Severe,Hyperkalemia,Monitor potassium levels
+Atorvastatin,Clarithromycin,Severe,Muscle breakdown (Rhabdomyolysis),Avoid combination
+Simvastatin,Erythromycin,Severe,Muscle toxicity,Avoid use together
+Prednisone,Ibuprofen,Severe,GI ulcer/bleeding,Use gastroprotection
+Heparin,Aspirin,Severe,Major bleeding,Strict monitoring required
+Digoxin,Amiodarone,Severe,Digoxin toxicity,Dose adjustment required
+Tramadol,Sertraline,Severe,Serotonin syndrome,Avoid combination
+Linezolid,Fluoxetine,Severe,Serotonin syndrome,Avoid use
+Rifampin,Warfarin,Severe,Reduced anticoagulant effect,Adjust warfarin dose
+Ciprofloxacin,Tizanidine,Severe,Severe hypotension,Contraindicated
+Spironolactone,Lisinopril,Severe,Severe hyperkalemia,Monitor potassium
+Amlodipine,Ibuprofen,Moderate,Reduced BP effect,Monitor blood pressure
+Metformin,Cimetidine,Moderate,Metformin accumulation,Monitor kidney function
+Atorvastatin,Grapefruit,Moderate,Increased statin levels,Limit grapefruit intake
+Omeprazole,Clopidogrel,Moderate,Reduced antiplatelet effect,Monitor therapy
+Paracetamol,Warfarin,Moderate,Increased INR,Monitor INR
+Azithromycin,Digoxin,Moderate,Digoxin toxicity,Monitor levels
+Metformin,Insulin,Moderate,Hypoglycemia,Monitor glucose
+Lisinopril,Ibuprofen,Moderate,Reduced kidney function,Monitor creatinine
+Hydrochlorothiazide,Lithium,Moderate,Lithium toxicity,Monitor lithium
+Prednisone,Metformin,Moderate,High blood sugar,Monitor glucose
+Aspirin,Ibuprofen,Moderate,Reduced aspirin effect,Separate dosing times
+Clopidogrel,Omeprazole,Moderate,Reduced clopidogrel activation,Consider alternative
+Doxycycline,Antacids,Moderate,Reduced antibiotic absorption,Separate by 2 hours
+Levothyroxine,Calcium,Moderate,Reduced thyroid absorption,Take separately
+Sertraline,NSAIDs,Moderate,Bleeding risk,Monitor signs of bleeding
+Amoxicillin,Methotrexate,Moderate,Increased methotrexate toxicity,Monitor labs
+Insulin,Beta-blockers,Moderate,Mask hypoglycemia symptoms,Monitor glucose
+Amlodipine,Simvastatin,Moderate,Increased statin levels,Limit simvastatin dose
+Fluoxetine,Tramadol,Moderate,Serotonin syndrome risk,Monitor symptoms
+Metronidazole,Alcohol,Moderate,Severe nausea/vomiting,Avoid alcohol
+Paracetamol,Ibuprofen,Mild,Minor GI discomfort,Take with food
+Amlodipine,Paracetamol,Mild,Minimal interaction,Safe combination
+Metformin,Paracetamol,Mild,No major interaction,Safe use
+Lisinopril,Paracetamol,Mild,Minimal effect,Safe use
+Omeprazole,Paracetamol,Mild,No significant interaction,Safe
+Atorvastatin,Amlodipine,Mild,Minor statin increase,Monitor
+Azithromycin,Paracetamol,Mild,Minimal interaction,Safe
+Hydrochlorothiazide,Amlodipine,Mild,Mild BP change,Monitor BP
+Prednisone,Paracetamol,Mild,Minor GI upset,Take with food
+Amoxicillin,Paracetamol,Mild,Safe combination,No action needed
+Metformin,Amlodipine,Mild,Minimal interaction,Safe
+Sertraline,Paracetamol,Mild,No major interaction,Safe
+Ibuprofen,Omeprazole,Mild,Reduced stomach irritation,Beneficial combo
+Levothyroxine,Paracetamol,Mild,No interaction,Safe
+Aspirin,Paracetamol,Mild,Mild bleeding risk,Monitor if high dose

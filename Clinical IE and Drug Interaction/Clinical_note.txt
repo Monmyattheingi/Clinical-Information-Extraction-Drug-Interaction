@@ -1,0 +1,19 @@
+တီချယ်ရှင့် ဒါလေးတွေက sample စမ်းလို့ရအောင် clinical notes လေးတွေပါရှင့် တခြားအပြင်က clinical note နဲ့လည်းစမ်းလို့ရပါတယ်ရှင့်။
+
+Sample clinical_note
+
+. Patient with hypertension taking Amlodipine 10mg daily for 2 weeks. Recently started Ibuprofen for back pain.
+. Patient reports chest pain for 3 days and was prescribed 5mg Amlodipine daily. Denies headache.
+. Patient on Warfarin therapy for 3 months. Started Aspirin 75mg daily. Complains of mild dizziness.
+. Patient prescribed Paracetamol 500mg for 3 days due to headache.
+. Patient taking Lisinopril for hypertension and recently added Ibuprofen for knee pain. Also on Metformin 500mg for diabetes.
+. Patient currently on Warfarin and Ibuprofen. Also prescribed Paracetamol 500mg for 5 days.
+. 65-year-old male with atrial fibrillation on Digoxin and Amiodarone for 4 weeks. Reports nausea but denies headache.
+. Patient on Simvastatin therapy started Erythromycin 500mg for infection.
+. Patient taking Paracetamol and Amlodipine daily. No fever or cough reported.
+. Patient with Type 2 Diabetes on Metformin 500mg twice daily for 6 months. Recently started Sitagliptin 100mg once daily. Denies hypoglycemia.
+. 72-year-old female with chronic atrial fibrillation taking Warfarin 3mg daily. Started Amiodarone 200mg for arrhythmia control. Reports mild dizziness.
+. Patient reports severe back pain for 4 days. Prescribed Ibuprofen 400mg TID and Paracetamol 500mg PRN. No fever or nausea reported.
+. 55-year-old male with hypertension taking Lisinopril 10mg daily. Recently prescribed Hydrochlorothiazide 25mg daily. Complains of occasional headache.
+. Patient on Omeprazole 20mg daily for GERD. Started Clarithromycin 500mg BID for 7 days. Denies diarrhea.
+
